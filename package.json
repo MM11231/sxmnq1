@@ -7,9 +7,13 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "dump": "node dump_schema.ts",
+<<<<<<< HEAD
     "sync": "node tavern_sync.mjs",
     "build:white-tower": "node scripts/build-white-tower.mjs",
     "test:white-tower": "node tests/white-tower/check-npc-copy.mjs"
+=======
+    "sync": "node tavern_sync.mjs"
+>>>>>>> 92a4eeb8c92456f26ed4e78221ed528d5501dd61
   },
   "browserslist": [
     "defaults and partially supports es6-module"
